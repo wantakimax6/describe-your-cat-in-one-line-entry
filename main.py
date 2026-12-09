@@ -1,24 +1,29 @@
 #!/usr/bin/env python3
 """Describe Your Cat in One Line — make.fun entry.
 
-Writes exactly one line (154 characters) describing Tomat, a scruffy
-alley tabby who has claimed the helmet on my motorbike as his bed.
+Writes exactly one line (187 characters) describing Kopi, a grey tabby
+with a white chin who refuses her own water bowl and drinks only from
+the goldfish bowl, while the fish hides behind the little castle.
 
 The line was checked against every published entry for this bounty
-(full paging of the make.fun submissions API; 223 artifact texts read
+(full paging of the make.fun submissions API; 288 artifact texts read
 at build time): no exact match and no close copy. Nobody in the field
-writes about a motorbike helmet, an alley tabby, or a ride that starts
-with an eviction — the crowded field is 4 a.m. wake-ups, stolen socks,
-stolen chairs, laptops, and murdered houseplants.
+writes about a goldfish bowl, a castle, or a white chin. The first
+candidate line (Tomat, the alley tabby in the motorbike helmet) was
+abandoned after the re-check found two newer entries colliding with it:
+one street cat napping on a motorbike seat, and another cat actually
+named Tomat who evicted a doormat. The crowded field is 4 a.m.
+wake-ups, stolen socks, stolen chairs, laptops, and murdered
+houseplants.
 """
 
 import os
 import sys
 
 LINE = (
-    "Tomat, a scruffy tabby from the alley, sleeps in the helmet on my "
-    "motorbike, and every ride starts with me evicting a cat who acts "
-    "like I stole his house."
+    "Kopi, a grey tabby with a white chin, has never once drunk from "
+    "her own bowl \u2014 she drinks from the goldfish bowl, and the fish "
+    "files a complaint every morning by hiding behind the castle."
 )
 
 
